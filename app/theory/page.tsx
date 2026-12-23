@@ -125,6 +125,10 @@ export default function TheoryIndex() {
         <div className="mx-auto max-w-6xl px-5 lg:px-8 py-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs uppercase tracking-widest text-muted-foreground">
           <span className="text-foreground/60">Jump to</span>
           <span aria-hidden className="h-3 w-px bg-border" />
+          <Link href="/theory/explore" className="text-foreground hover:underline underline-offset-4">
+            From the ground up
+          </Link>
+          <span aria-hidden className="h-3 w-px bg-border" />
           <Link href="/theory/one-page" className="text-foreground hover:underline underline-offset-4">
             On one page
           </Link>
@@ -228,6 +232,24 @@ export default function TheoryIndex() {
               Some of the ideas, as diagrams you can play with.
             </p>
           </div>
+
+          <Link
+            href="/theory/explore"
+            className="group block rounded-3xl border-2 border-foreground bg-[#fdf1d6] px-6 py-8 md:px-10 md:py-10 mb-6 grid md:grid-cols-[1fr_auto] gap-6 items-center shadow-[4px_5px_0_#f0b93a]"
+          >
+            <div>
+              <div className="text-[11px] uppercase tracking-[0.16em] text-muted-foreground">The explorable map</div>
+              <div className="mt-2 font-display text-3xl md:text-4xl">From the ground up</div>
+              <p className="mt-2 text-muted-foreground max-w-xl">
+                Start with what exists and watch the stories get built on top of it, in eight steps: the slice, Saran Wrap, narrative,
+                energy states, key narratives, contests, biases, and getting out. Drawings to play with and 64 ideas to open, in
+                Edahn’s own words.
+              </p>
+            </div>
+            <span className="rounded-full border border-foreground bg-background px-4 py-2 text-sm group-hover:bg-foreground group-hover:text-background justify-self-start">
+              Explore it →
+            </span>
+          </Link>
 
           <Link
             href="/theory/one-page"
